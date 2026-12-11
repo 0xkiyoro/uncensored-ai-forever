@@ -152,7 +152,7 @@ Want another model in the vault? Add an entry to [`data/picks.json`](data/picks.
 
 ## Limits
 
-- Run on real hardware so far: Windows 11 with an RTX 4060 Ti (8 GB), for `scan`, `plan`, `pull`, `verify` and repair. macOS and Linux are covered by the test suite only. The hand-off to Ollama in `run` is covered by tests of the file it writes and has not been run against a live Ollama yet.
+- Run by hand so far: Windows 11 with an RTX 4060 Ti (8 GB), for `scan`, `plan`, `pull`, `verify` and repair. On macOS and Linux the test suite, `scan` and `plan` run on GitHub's machines on every push; a real download there has not been tried yet. The hand-off to Ollama in `run` is covered by tests of the file it writes and has not been run against a live Ollama yet.
 - `ark` reads NVIDIA cards through `nvidia-smi` and Apple silicon through its shared memory. On an AMD or Intel card it plans for the processor. Pick a model by hand with `python ark.py run --model ID`.
 - `run` sets up chat models. For images, video and music, `ark` saves and checks the files. You load them in ComfyUI yourself.
 - "Uncensored" means the model was tuned to stop refusing. It does not make an answer correct. Check what matters.
