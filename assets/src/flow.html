@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css"><style>
+body{width:1280px;height:272px}
+.w{position:absolute;left:48px;top:44px;right:48px;display:flex;gap:18px}
+.s{flex:1;position:relative;padding-top:54px}
+.s:before{content:'';position:absolute;left:0;right:-18px;top:17px;border-top:1.5px solid var(--line)}
+.s:last-child:before{right:0}
+.n{position:absolute;left:0;top:0;width:36px;height:36px;border:1.5px solid var(--ink);background:var(--bg);border-radius:8px;font:700 15px/33px 'JBM';text-align:center}
+.s.end .n{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+h3{font:700 23px/1 'Inter';letter-spacing:-.5px}
+p{font:400 14.5px/1.42 'Inter';color:var(--mut);margin-top:12px}
+p b{color:var(--ink);font-weight:600}
+code{font:700 12.5px/1 'JBM';color:var(--ok);display:block;margin-top:14px}
+</style></head><body><script>
+if(new URLSearchParams(location.search).get('t')==='light')document.body.className='light';
+const S=[['Scan','Graphics memory, normal memory, free disk. <b>Nothing leaves your machine.</b>','ark scan'],
+['Plan','The strongest uncensored model that fits your card, then a kit <b>sized to your disk</b>.','ark plan'],
+['Fetch','Each file from <b>one fixed commit</b> into name.part. A stopped download continues.','ark pull'],
+['Check','SHA-256 against the publisher\'s. <b>Only then</b> the file gets its name.','ark verify'],
+['Run','Ollama loads the saved file as my-ai. <b>No network needed.</b>','ark run']];
+document.body.innerHTML+='<div class="w">'+S.map((s,i)=>`<div class="s ${i==4?'end':''}"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p><code>python ${s[2].replace('ark ','ark.py ')}</code></div>`).join('')+'</div>';
+</script></body></html>

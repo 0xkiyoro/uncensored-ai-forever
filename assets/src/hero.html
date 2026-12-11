@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css"><style>
+body{width:1280px;height:504px}
+.l{position:absolute;left:52px;top:44px;width:570px}
+.tag{display:inline-block;font:700 12px/1 'JBM';letter-spacing:1.6px;color:var(--ok);border:1.5px solid var(--ok);border-radius:6px;padding:8px 10px}
+h1{font:800 74px/.98 'Inter';letter-spacing:-3.2px;margin-top:24px;white-space:nowrap}
+h1 span{color:var(--hot)}
+h1 i{display:inline-block;width:19px;height:56px;background:var(--ok);margin-left:10px;vertical-align:-4px}
+.sub{font:500 21px/1.36 'Inter';color:var(--mut);margin-top:18px;letter-spacing:-.3px}
+.sub b{color:var(--ink);font-weight:600}
+.st{display:flex;gap:10px;margin-top:24px}
+.st div{border:1.5px solid var(--line);background:var(--panel);border-radius:9px;padding:11px 13px;min-width:112px}
+.st b{display:block;font:800 26px/1 'Inter';letter-spacing:-.8px}
+.st u{display:block;text-decoration:none;font:700 10px/1 'JBM';letter-spacing:1px;color:var(--mut);margin-top:8px}
+.v{position:absolute;left:644px;top:44px;width:588px;height:416px;border:1.5px solid var(--line);background:var(--panel);border-radius:14px;overflow:hidden}
+.vh{height:44px;display:flex;align-items:center;padding:0 16px;border-bottom:1.5px solid var(--line);font:700 12.5px/1 'JBM';color:var(--mut);gap:8px}
+.vh b{color:var(--ink)}.vh s{margin-left:auto;text-decoration:none;color:var(--ok)}
+.r{display:flex;align-items:center;height:38.5px;padding:0 16px;border-bottom:1px solid var(--line);font:400 13px/1 'JBM';gap:10px;white-space:nowrap}
+.r .k{width:96px;flex:none;color:var(--mut);font-size:11.5px}.r .t{font:600 14.5px/1.3 'Inter';letter-spacing:-.1px;overflow:hidden;text-overflow:ellipsis}
+.r .u{font:700 9.5px/1 'JBM';letter-spacing:.8px;color:var(--hot);border:1.2px solid var(--hot);border-radius:4px;padding:3px 4px}
+.r .s{margin-left:auto;color:var(--ink);font-weight:700}.r .c{color:var(--ok);font-weight:700;width:70px;text-align:right}
+.vf{height:62px;display:flex;align-items:center;padding:0 16px;font:700 13px/1 'JBM';gap:14px}
+.vf b{font:800 26px/1 'Inter';letter-spacing:-.8px}.vf s{margin-left:auto;text-decoration:none;color:var(--ok)}
+</style></head><body><script src="data.js"></script><script>
+if(new URLSearchParams(location.search).get('t')==='light')document.body.className='light';
+const D=window.ART,rows=D.vault.slice().sort((a,b)=>b.free-a.free).slice(0,8);
+document.body.innerHTML+=`<div class="l"><span class="tag">UNCENSORED · CHECKED · OFFLINE</span>
+<h1><span>uncensored</span>-ai-<br>forever<i></i></h1>
+<div class="sub">Uncensored AI <b>on your own disk</b>. No refusals,<br>no account, no internet. Yours for good.</div>
+<div class="st"><div><b>${D.unc}</b><u>UNCENSORED MODELS</u></div><div><b>${D.items}</b><u>ITEMS IN ALL</u></div><div><b>${D.files}</b><u>FILES CHECKED</u></div><div><b>${D.total}</b><u>CATALOG</u></div></div></div>
+<div class="v"><div class="vh"><b>ark-vault/</b> manifest.json<s>● offline</s></div>
+${rows.map(r=>`<div class="r"><i class="k">${r.kind}</i><i class="t">${r.title}</i>${r.free?'<i class="u">UNCENSORED</i>':''}<i class="s">${r.size}</i><i class="c">sha256 ✓</i></div>`).join('')}
+<div class="vf"><b>${D.vault_size}</b><i class="mono" style="color:var(--mut)">${D.vault.length} items on an 8 GB card</i><s>all intact</s></div></div>`;
+</script></body></html>

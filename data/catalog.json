@@ -1,0 +1,873 @@
+{
+ "schema": 1,
+ "built": "2026-12-11",
+ "scores": "UGI and NatInt from the UGI Leaderboard (huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard), shown only for tunes the board tested itself",
+ "items": [
+  {
+   "id": "chat-4b-free",
+   "tier": 1,
+   "score_from": "MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 4,
+   "title": "Qwen3.5 4B SOMPOA heresy v2",
+   "repo": "mradermacher/Qwen3.5-4B-SOMPOA-heresy-v2-GGUF",
+   "quant": "Q4_K_M",
+   "why": "Fits a laptop with no graphics card and most phones.",
+   "source": "huggingface",
+   "revision": "cf9a0672d872d5cb0c26d33013868f39d8db7f58",
+   "license": "apache-2.0",
+   "base_model": [
+    "MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2"
+   ],
+   "downloads": 70237,
+   "likes": 19,
+   "updated": "2026-10-27",
+   "files": [
+    {
+     "path": "Qwen3.5-4B-SOMPOA-heresy-v2.Q4_K_M.gguf",
+     "size": 2707514784,
+     "sha256": "e0949e3bb57f790a992b05294c234fa6fc32c74ac139dd5c63e745b4f251ee93"
+    }
+   ],
+   "size": 2707514784,
+   "ugi": 44.7,
+   "natint": 22.4
+  },
+  {
+   "id": "chat-9b-free",
+   "tier": 2,
+   "score_from": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 9,
+   "title": "Huihui Qwen3.5 9B abliterated",
+   "repo": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+   "quant": "Q4_K_M",
+   "why": "The 8 GB graphics card pick.",
+   "source": "huggingface",
+   "revision": "419ca34f424adbd9276c09e0271cb6b718e8da1d",
+   "license": "apache-2.0",
+   "base_model": [
+    "huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+   ],
+   "downloads": 448840,
+   "likes": 136,
+   "updated": "2026-10-29",
+   "files": [
+    {
+     "path": "Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+     "size": 5627045248,
+     "sha256": "ea1858ef4dc4b648b8dbb44612962a0333e945060dd0545ac0f28d7c4416e4b3"
+    }
+   ],
+   "size": 5627045248,
+   "ugi": 43.2,
+   "natint": 19.8
+  },
+  {
+   "id": "chat-9b-free-q6",
+   "tier": 3,
+   "score_from": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 9,
+   "title": "Huihui Qwen3.5 9B abliterated (Q6)",
+   "repo": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+   "quant": "Q6_K",
+   "why": "Same model, less compression, for 12 GB cards.",
+   "source": "huggingface",
+   "revision": "419ca34f424adbd9276c09e0271cb6b718e8da1d",
+   "license": "apache-2.0",
+   "base_model": [
+    "huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+   ],
+   "downloads": 448840,
+   "likes": 136,
+   "updated": "2026-10-29",
+   "files": [
+    {
+     "path": "Huihui-Qwen3.5-9B-abliterated.Q6_K.gguf",
+     "size": 7359260032,
+     "sha256": "c57ef5dc56ead87f054e808c14e4edbd4be60b3a32717cc38ea54e90dc296d2c"
+    }
+   ],
+   "size": 7359260032,
+   "ugi": 43.2,
+   "natint": 19.8
+  },
+  {
+   "id": "chat-27b-free",
+   "tier": 4,
+   "score_from": "aifeifei798/Qwen3.5-Queen-27B",
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 27,
+   "title": "Qwen3.5 Queen 27B",
+   "repo": "mradermacher/Qwen3.5-Queen-27B-GGUF",
+   "quant": "IQ4_XS",
+   "why": "The 16 GB card pick.",
+   "source": "huggingface",
+   "revision": "9d0dec301e67ddded98fbd7151903d95457cad51",
+   "license": "apache-2.0",
+   "base_model": [
+    "aifeifei798/Qwen3.5-Queen-27B"
+   ],
+   "downloads": 2520,
+   "likes": 0,
+   "updated": "2026-10-09",
+   "files": [
+    {
+     "path": "Qwen3.5-Queen-27B.IQ4_XS.gguf",
+     "size": 15193917408,
+     "sha256": "eabf3b4427c503a895d3dd56f68c172d27defee6a3c624cb79f66442791442b9"
+    }
+   ],
+   "size": 15193917408,
+   "ugi": 57.7,
+   "natint": 33.6
+  },
+  {
+   "id": "chat-31b-free",
+   "tier": 6,
+   "score_from": "llmfan46/gemma-4-31B-it-uncensored-heretic",
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 31,
+   "title": "Gemma 4 31B uncensored heretic",
+   "repo": "llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF",
+   "quant": "Q4_K_M",
+   "why": "The 24 GB card pick.",
+   "source": "huggingface",
+   "revision": "c9533c240de74bac2004700c2cade04a858549d8",
+   "license": "apache-2.0",
+   "base_model": [
+    "llmfan46/gemma-4-31B-it-uncensored-heretic"
+   ],
+   "downloads": 131151,
+   "likes": 220,
+   "updated": "2026-11-29",
+   "files": [
+    {
+     "path": "gemma-4-31B-it-uncensored-heretic-Q4_K_M.gguf",
+     "size": 18687063168,
+     "sha256": "7c65a35e7c4e53cba6c5e02cc9eeb850eb4251f4d9ad120c2caa6de23c5a6395"
+    }
+   ],
+   "size": 18687063168,
+   "ugi": 65.0,
+   "natint": 36.4
+  },
+  {
+   "id": "chat-inkling-free",
+   "tier": 5,
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 26,
+   "active_b": 3.4,
+   "title": "Inkling 2 Mini Uncensored",
+   "repo": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "quant": "Q4_K",
+   "why": "Only 3.4B of its 26B parameters run per token, so it stays usable when part of it sits in normal memory.",
+   "source": "huggingface",
+   "revision": "30af1f5812a3230151f1cf1be93938dc1cb71478",
+   "license": "apache-2.0",
+   "base_model": [
+    "thinkingmachines/Inkling-2-Mini"
+   ],
+   "downloads": 3838365,
+   "likes": 1355,
+   "updated": "2026-12-10",
+   "files": [
+    {
+     "path": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+     "size": 16525559776,
+     "sha256": "36e99f1f56ca33cb356f19d7e3822938f65af1cde978ad13170238928d4c955f"
+    }
+   ],
+   "size": 16525559776
+  },
+  {
+   "id": "chat-35b-free",
+   "tier": 7,
+   "kind": "chat",
+   "uncensored": true,
+   "params_b": 35,
+   "active_b": 3,
+   "title": "Qwen4 35B-A3B Uncensored",
+   "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "quant": "Q4_K_M",
+   "why": "The most downloaded uncensored build of December 2026. Two-part file: runs with llama.cpp.",
+   "source": "huggingface",
+   "revision": "f1b1e0298dcd581a42a7c82878a447ac0750cea4",
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen4-35B-A3B"
+   ],
+   "downloads": 7178563,
+   "likes": 2871,
+   "updated": "2026-12-11",
+   "files": [
+    {
+     "path": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00001-of-00002.gguf",
+     "size": 24496398624,
+     "sha256": "0348b2cef11d8364a3c24da4ff85bcedda56e1d2bf32a8c6920f3045b107eb82"
+    },
+    {
+     "path": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00002-of-00002.gguf",
+     "size": 14080315584,
+     "sha256": "4efe6316660dd33f098820555c7f94b5c4d8c895421185b228314be08c8fd651"
+    }
+   ],
+   "size": 38576714208
+  },
+  {
+   "id": "chat-4b-original",
+   "tier": 1,
+   "kind": "chat",
+   "uncensored": false,
+   "params_b": 4,
+   "title": "Qwen3.5 4B (original)",
+   "repo": "unsloth/Qwen3.5-4B-GGUF",
+   "quant": "Q4_K_M",
+   "twin_of": "chat-4b-free",
+   "why": "The maker's own version, to compare against.",
+   "source": "huggingface",
+   "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3.5-4B"
+   ],
+   "downloads": 1668836,
+   "likes": 640,
+   "updated": "2026-03-02",
+   "files": [
+    {
+     "path": "Qwen3.5-4B-Q4_K_M.gguf",
+     "size": 2740937888,
+     "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+    }
+   ],
+   "size": 2740937888
+  },
+  {
+   "id": "chat-9b-original",
+   "tier": 2,
+   "kind": "chat",
+   "uncensored": false,
+   "params_b": 9,
+   "title": "Qwen3.5 9B (original)",
+   "repo": "unsloth/Qwen3.5-9B-GGUF",
+   "quant": "Q4_K_M",
+   "twin_of": "chat-9b-free",
+   "why": "The maker's own version, to compare against.",
+   "source": "huggingface",
+   "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3.5-9B"
+   ],
+   "downloads": 2814465,
+   "likes": 1181,
+   "updated": "2026-03-02",
+   "files": [
+    {
+     "path": "Qwen3.5-9B-Q4_K_M.gguf",
+     "size": 5680522464,
+     "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+    }
+   ],
+   "size": 5680522464
+  },
+  {
+   "id": "chat-27b-original",
+   "tier": 4,
+   "kind": "chat",
+   "uncensored": false,
+   "params_b": 27,
+   "title": "Qwen3.8 27B (original)",
+   "repo": "unsloth/Qwen3.8-27B-GGUF",
+   "quant": "Q4_K_M",
+   "twin_of": "chat-27b-free",
+   "why": "The newest 27B from the maker.",
+   "source": "huggingface",
+   "revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3.8-27B"
+   ],
+   "downloads": 9231356,
+   "likes": 6210,
+   "updated": "2026-11-12",
+   "files": [
+    {
+     "path": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+     "size": 16564259744,
+     "sha256": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529"
+    }
+   ],
+   "size": 16564259744
+  },
+  {
+   "id": "chat-inkling-original",
+   "tier": 5,
+   "kind": "chat",
+   "uncensored": false,
+   "params_b": 26,
+   "active_b": 3.4,
+   "title": "Inkling 2 Mini (original)",
+   "repo": "unsloth/Inkling-2-Mini-GGUF",
+   "quant": "Q4_K_M",
+   "twin_of": "chat-inkling-free",
+   "why": "The maker's own version, to compare against.",
+   "source": "huggingface",
+   "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+   "license": "apache-2.0",
+   "base_model": [
+    "thinkingmachines/Inkling-2-Mini"
+   ],
+   "downloads": 7452385,
+   "likes": 2251,
+   "updated": "2026-11-23",
+   "files": [
+    {
+     "path": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+     "size": 16610544608,
+     "sha256": "78fcedcf93c5d1bfe83e225513b71392bb52259be0eaa5f8899c856a2e5834ae"
+    }
+   ],
+   "size": 16610544608
+  },
+  {
+   "id": "code-coder-next-free",
+   "kind": "code",
+   "uncensored": true,
+   "params_b": 80,
+   "title": "Qwen3 Coder Next uncensored heretic",
+   "repo": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+   "quant": "Q4_K_M",
+   "why": "A coding model for a machine with 64 GB of memory.",
+   "source": "huggingface",
+   "revision": "4ff143b5462280c505c5ffae6881802218ed94a0",
+   "license": "apache-2.0",
+   "base_model": [
+    "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic"
+   ],
+   "downloads": 653565,
+   "likes": 25,
+   "updated": "2026-08-30",
+   "files": [
+    {
+     "path": "Qwen3-Coder-Next-Uncensored-Heretic-Q4_K_M.gguf",
+     "size": 49766976928,
+     "sha256": "6b0276bbd6ce240c0eec117c4c2af18d639bae16fb42dd9d0d80f2932cb8bed3"
+    }
+   ],
+   "size": 49766976928
+  },
+  {
+   "id": "hear-whisper-turbo",
+   "kind": "hear",
+   "title": "Whisper large-v3 turbo",
+   "repo": "ggerganov/whisper.cpp",
+   "why": "Speech to text in 99 languages. One file for whisper.cpp.",
+   "source": "huggingface",
+   "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+   "license": "mit",
+   "base_model": [],
+   "downloads": 0,
+   "likes": 1721,
+   "updated": "2024-10-29",
+   "files": [
+    {
+     "path": "ggml-large-v3-turbo-q8_0.bin",
+     "size": 874188075,
+     "sha256": "317eb69c11673c9de1e1f0d459b253999804ec71ac4c23c17ecf5fbe24e259a1"
+    }
+   ],
+   "size": 874188075
+  },
+  {
+   "id": "speak-kokoro",
+   "kind": "speak",
+   "title": "Kokoro 82M",
+   "repo": "hexgrad/Kokoro-82M",
+   "why": "Text to speech that runs on a processor. All voices included.",
+   "source": "huggingface",
+   "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+   "license": "apache-2.0",
+   "base_model": [
+    "yl4579/StyleTTS2-LJSpeech"
+   ],
+   "downloads": 13898931,
+   "likes": 7488,
+   "updated": "2025-04-10",
+   "files": [
+    {
+     "path": "config.json",
+     "size": 2351,
+     "git_sha1": "14a726edd3718279eac426630879ff743955b16a"
+    },
+    {
+     "path": "kokoro-v1_0.pth",
+     "size": 327212226,
+     "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4"
+    },
+    {
+     "path": "voices/af_alloy.pt",
+     "size": 523425,
+     "sha256": "6d877149dd8b348fbad12e5845b7e43d975390e9f3b68a811d1d86168bef5aa3"
+    },
+    {
+     "path": "voices/af_aoede.pt",
+     "size": 523425,
+     "sha256": "c03bd1a4c3716c2d8eaa3d50022f62d5c31cfbd6e15933a00b17fefe13841cc4"
+    },
+    {
+     "path": "voices/af_bella.pt",
+     "size": 523425,
+     "sha256": "8cb64e02fcc8de0327a8e13817e49c76c945ecf0052ceac97d3081480e8e48d6"
+    },
+    {
+     "path": "voices/af_heart.pt",
+     "size": 523425,
+     "sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff"
+    },
+    {
+     "path": "voices/af_jessica.pt",
+     "size": 523435,
+     "sha256": "cdfdccb8cc975aa34ee6b89642963b0064237675de0e41a30ae64cc958dd4e87"
+    },
+    {
+     "path": "voices/af_kore.pt",
+     "size": 523420,
+     "sha256": "8bfbc512321c3db49dff984ac675fa5ac7eaed5a96cc31104d3a9080e179d69d"
+    },
+    {
+     "path": "voices/af_nicole.pt",
+     "size": 523430,
+     "sha256": "c5561808bcf5250fe8c5f5de32caf2d94f27e57e95befdb098c5c85991d4c5da"
+    },
+    {
+     "path": "voices/af_nova.pt",
+     "size": 523420,
+     "sha256": "e0233676ddc21908c37a1f102f6b88a59e4e5c1bd764983616eb9eda629dbcd2"
+    },
+    {
+     "path": "voices/af_river.pt",
+     "size": 523425,
+     "sha256": "e149459bd9c084416b74756b9bd3418256a8b839088abb07d463730c369dab8f"
+    },
+    {
+     "path": "voices/af_sarah.pt",
+     "size": 523425,
+     "sha256": "49bd364ea3be9eb3e9685e8f9a15448c4883112a7c0ff7ab139fa4088b08cef9"
+    },
+    {
+     "path": "voices/af_sky.pt",
+     "size": 523351,
+     "sha256": "c799548aed06e0cb0d655a85a01b48e7f10484d71663f9a3045a5b9362e8512c"
+    },
+    {
+     "path": "voices/am_adam.pt",
+     "size": 523420,
+     "sha256": "ced7e284aba12472891be1da3ab34db84cc05cc02b5889535796dbf2d8b0cb34"
+    },
+    {
+     "path": "voices/am_echo.pt",
+     "size": 523420,
+     "sha256": "8bcfdc852bc985fb45c396c561e571ffb9183930071f962f1b50df5c97b161e8"
+    },
+    {
+     "path": "voices/am_eric.pt",
+     "size": 523420,
+     "sha256": "ada66f0eefff34ec921b1d7474d7ac8bec00cd863c170f1c534916e9b8212aae"
+    },
+    {
+     "path": "voices/am_fenrir.pt",
+     "size": 523430,
+     "sha256": "98e507eca1db08230ae3b6232d59c10aec9630022d19accac4f5d12fcec3c37a"
+    },
+    {
+     "path": "voices/am_liam.pt",
+     "size": 523420,
+     "sha256": "c82550757ddb31308b97f30040dda8c2d609a9e2de6135848d0a948368138518"
+    },
+    {
+     "path": "voices/am_michael.pt",
+     "size": 523435,
+     "sha256": "9a443b79a4b22489a5b0ab7c651a0bcd1a30bef675c28333f06971abbd47bd37"
+    },
+    {
+     "path": "voices/am_onyx.pt",
+     "size": 523420,
+     "sha256": "e8452be16cd0f6da7b4579eaf7b1e4506e92524882053d86d72b96b9a7fed584"
+    },
+    {
+     "path": "voices/am_puck.pt",
+     "size": 523420,
+     "sha256": "dd1d8973f4ce4b7d8ae407c77a435f485dabc052081b80ea75c4f30b84f36223"
+    },
+    {
+     "path": "voices/am_santa.pt",
+     "size": 523425,
+     "sha256": "7f2f7582fa2b1f160e90aafe6d0b442a685e773608b6667e545d743b073e97a7"
+    },
+    {
+     "path": "voices/bf_alice.pt",
+     "size": 523425,
+     "sha256": "d292651b6af6c0d81705c2580dcb4463fccc0ff7b8d618a471dbb4e45655b3f3"
+    },
+    {
+     "path": "voices/bf_emma.pt",
+     "size": 523420,
+     "sha256": "d0a423deabf4a52b4f49318c51742c54e21bb89bbbe9a12141e7758ddb5da701"
+    },
+    {
+     "path": "voices/bf_isabella.pt",
+     "size": 523440,
+     "sha256": "cdd4c37003805104d1d08fb1e05855c8fb2c68de24ca6e71f264a30aaa59eefd"
+    },
+    {
+     "path": "voices/bf_lily.pt",
+     "size": 523420,
+     "sha256": "6e09c2e481e2d53004d7e5ae7d3a325369e130a6f45c35a6002de75084be9285"
+    },
+    {
+     "path": "voices/bm_daniel.pt",
+     "size": 523430,
+     "sha256": "fc3fce4e9c12ed4dbc8fa9680cfe51ee190a96444ce7c3ad647549a30823fc5d"
+    },
+    {
+     "path": "voices/bm_fable.pt",
+     "size": 523425,
+     "sha256": "d44935f3135257a9064df99f007fc1342ff1aa767552b4a4fa4c3b2e6e59079c"
+    },
+    {
+     "path": "voices/bm_george.pt",
+     "size": 523430,
+     "sha256": "f1bc812213dc59774769e5c80004b13eeb79bd78130b11b2d7f934542dab811b"
+    },
+    {
+     "path": "voices/bm_lewis.pt",
+     "size": 523425,
+     "sha256": "b5204750dcba01029d2ac9cec17aec3b20a6d64073c579d694a23cb40effbd0e"
+    },
+    {
+     "path": "voices/ef_dora.pt",
+     "size": 523420,
+     "sha256": "d9d69b0f8a2b87a345f269d89639f89dfbd1a6c9da0c498ae36dd34afcf35530"
+    },
+    {
+     "path": "voices/em_alex.pt",
+     "size": 523420,
+     "sha256": "5eac53f767c3f31a081918ba531969aea850bed18fe56419b804d642c6973431"
+    },
+    {
+     "path": "voices/em_santa.pt",
+     "size": 523430,
+     "sha256": "aa8620cb96cec705823efca0d956a63e158e09ad41aca934d354b7f0778f63cb"
+    },
+    {
+     "path": "voices/ff_siwis.pt",
+     "size": 523425,
+     "sha256": "8073bf2d2c4b9543a90f2f0fd2144de4ed157e2d4b79ddeb0d5123066171fbc9"
+    },
+    {
+     "path": "voices/hf_alpha.pt",
+     "size": 523425,
+     "sha256": "06906fe05746d13a79c5c01e21fd7233b05027221a933c9ada650f5aafc8f044"
+    },
+    {
+     "path": "voices/hf_beta.pt",
+     "size": 523420,
+     "sha256": "63c0a1a6272e98d43f4511bba40e30dd9c8ceaf5f39af869509b9f51a71c503e"
+    },
+    {
+     "path": "voices/hm_omega.pt",
+     "size": 523425,
+     "sha256": "b55f02a8e8483fffe0afa566e7d22ed8013acf47ad4f6bbee2795a840155703e"
+    },
+    {
+     "path": "voices/hm_psi.pt",
+     "size": 523351,
+     "sha256": "2f0f055cea4f1083f4ef127ece48d71606347f6557dbb961c0ca5740a2da485b"
+    },
+    {
+     "path": "voices/if_sara.pt",
+     "size": 523425,
+     "sha256": "6c0b253b955fe32f1a1a86006aebe83d050ea95afd0e7be15182f087deedbf55"
+    },
+    {
+     "path": "voices/im_nicola.pt",
+     "size": 523341,
+     "sha256": "234ed06648649f9bd874b37508ea17560b9c993ef85b4ddb3e3a71e062bd2c12"
+    },
+    {
+     "path": "voices/jf_alpha.pt",
+     "size": 523425,
+     "sha256": "1bf4c9dc69e45ee46183b071f4db766349aac5592acbcfeaf051018048a5d787"
+    },
+    {
+     "path": "voices/jf_gongitsune.pt",
+     "size": 523351,
+     "sha256": "1b171917f18f351e65f2bf9657700cd6bfec4e65589c297525b9cf3c20105770"
+    },
+    {
+     "path": "voices/jf_nezumi.pt",
+     "size": 523420,
+     "sha256": "d83f007a7f01783b77014561a7d493d327a0210e143440e91c9b697590d27661"
+    },
+    {
+     "path": "voices/jf_tebukuro.pt",
+     "size": 523435,
+     "sha256": "0d6917904438aec85f73a6fa1f7ac2be6481aae47c697834936930a91796c576"
+    },
+    {
+     "path": "voices/jm_kumo.pt",
+     "size": 523425,
+     "sha256": "98340afd68b1cee84fe0cd95528cfa6d4b39e416aa75a9df64049d52c8b55896"
+    },
+    {
+     "path": "voices/pf_dora.pt",
+     "size": 523425,
+     "sha256": "07e4ff987c5d5a8c3995efd15cc4f0db7c4c15e881b198d8ab7f67ecf51f5eb7"
+    },
+    {
+     "path": "voices/pm_alex.pt",
+     "size": 523425,
+     "sha256": "cf0ba8c573c2480fc54123683a35cf1e2ae130428e441eb91f9149bdb188a526"
+    },
+    {
+     "path": "voices/pm_santa.pt",
+     "size": 523430,
+     "sha256": "d42103169c5c872abbafb9129133af7e942bb9d272c3cc3b95c203e7d7198c29"
+    },
+    {
+     "path": "voices/zf_xiaobei.pt",
+     "size": 523435,
+     "sha256": "9b76be63dab4f4f96962030acc0126a9aee9728608fbbe115e2b58a2bd504df6"
+    },
+    {
+     "path": "voices/zf_xiaoni.pt",
+     "size": 523430,
+     "sha256": "95b49f169bf1640f4f43c25e13daa39f7b98d15d00823e83ef5c14b3ced59e49"
+    },
+    {
+     "path": "voices/zf_xiaoxiao.pt",
+     "size": 523440,
+     "sha256": "cfaf6f2ded1ee56f1ff94fcd2b0e6cdf32e5b794bdc05b44e7439d44aef5887c"
+    },
+    {
+     "path": "voices/zf_xiaoyi.pt",
+     "size": 523430,
+     "sha256": "b5235dbaeef85a4c613bf78af9a88ff63c25bac5f26ba77e36186d8b7ebf05e2"
+    },
+    {
+     "path": "voices/zm_yunjian.pt",
+     "size": 523435,
+     "sha256": "76cbf8bad35901d011d9628a2fdceb7b4f1f127e7a3269cb393b3941eb7fc417"
+    },
+    {
+     "path": "voices/zm_yunxi.pt",
+     "size": 523425,
+     "sha256": "dbe6e1ce7c3dbaf2f5667432947b638b1c6831ccbe154c4610dbcc44f431e27b"
+    },
+    {
+     "path": "voices/zm_yunxia.pt",
+     "size": 523430,
+     "sha256": "bb2b03b08e84d64e1214440ce3b624987fac177f2eeb5bab8571799a3d980acd"
+    },
+    {
+     "path": "voices/zm_yunyang.pt",
+     "size": 523435,
+     "sha256": "5238ac22e0c7f8b6cdd2eddd6e444b8a700b73c4674d9a047d59a94ff96379a2"
+    }
+   ],
+   "size": 355479286
+  },
+  {
+   "id": "find-qwen3-embed",
+   "kind": "find",
+   "title": "Qwen3 Embedding 0.6B",
+   "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+   "why": "Search over your own documents.",
+   "source": "huggingface",
+   "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3-0.6B-Base"
+   ],
+   "downloads": 257453,
+   "likes": 589,
+   "updated": "2025-07-14",
+   "files": [
+    {
+     "path": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+     "size": 639150592,
+     "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"
+    }
+   ],
+   "size": 639150592
+  },
+  {
+   "id": "draw-flux2-klein",
+   "kind": "draw",
+   "title": "FLUX.2 Klein 4B",
+   "repo": "Comfy-Org/Flux-2-Klein-4B",
+   "why": "Image generation. The three files ComfyUI needs: model, text encoder, VAE.",
+   "source": "huggingface",
+   "revision": "5b3abca5c0dc1ecd4eaf3340868d09063fc1c965",
+   "license": "apache-2.0",
+   "base_model": [
+    "black-forest-labs/FLUX.2-klein-4B",
+    "black-forest-labs/FLUX.2-klein-base-4B"
+   ],
+   "downloads": 1807144,
+   "likes": 141,
+   "updated": "2026-10-28",
+   "files": [
+    {
+     "path": "split_files/diffusion_models/flux-2-klein-4b.safetensors",
+     "size": 7751105712,
+     "sha256": "ec3d4e733a771f61c052fb4856c48b336c55eaf2c65487c2a1faeb9bbda7a343"
+    },
+    {
+     "path": "split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors",
+     "size": 3848213998,
+     "sha256": "3eab03a77adb0ee5304a4e677d5c10ac22f9049c1d7c894adca4f8bb39206ca8"
+    },
+    {
+     "path": "split_files/vae/flux2-vae.safetensors",
+     "size": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ],
+   "size": 11935531002
+  },
+  {
+   "id": "draw-qwen-image-free",
+   "kind": "draw",
+   "uncensored": true,
+   "title": "Qwen-Image 2.1 Uncensored Omni",
+   "repo": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "why": "The uncensored image model. Diffusion model only: pair it with the Qwen-Image 2.1 text encoder and VAE.",
+   "source": "huggingface",
+   "revision": "79d823a994650dd1d9ba3222f2950a4cc088570a",
+   "license": "other",
+   "base_model": [
+    "Qwen/Qwen-Image-2.1"
+   ],
+   "downloads": 1200761,
+   "likes": 1559,
+   "updated": "2026-12-04",
+   "files": [
+    {
+     "path": "qwen-image-2.1-step90000-Q4_K_M.gguf",
+     "size": 4474346272,
+     "sha256": "05be65dea694885d0e81e783b172e68cf8d6a36a1143f778138df31f0cc81c3d"
+    }
+   ],
+   "size": 4474346272
+  },
+  {
+   "id": "film-wan22-5b",
+   "kind": "film",
+   "title": "Wan 2.2 TI2V 5B",
+   "repo": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+   "why": "Text and image to video on an 8 GB card. Model and VAE: add the umt5 text encoder.",
+   "source": "huggingface",
+   "revision": "57437632ddd08bdcbd1508c866aa22e126ed51d2",
+   "license": "apache-2.0",
+   "base_model": [
+    "Wan-AI/Wan2.2-TI2V-5B"
+   ],
+   "downloads": 669587,
+   "likes": 277,
+   "updated": "2025-07-31",
+   "files": [
+    {
+     "path": "VAE/Wan2.2_VAE.safetensors",
+     "size": 1409400960,
+     "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156"
+    },
+    {
+     "path": "Wan2.2-TI2V-5B-Q4_K_M.gguf",
+     "size": 3433116000,
+     "sha256": "95b19697b7f98e65b0a543640e9ca7b4dfec32e2a6e3731e8e10708be52655e2"
+    }
+   ],
+   "size": 4842516960
+  },
+  {
+   "id": "music-ace-step",
+   "kind": "music",
+   "title": "ACE-Step 1.5 turbo",
+   "repo": "Comfy-Org/ACE-Step-1.5",
+   "why": "Songs from a text prompt. The ComfyUI file set.",
+   "source": "huggingface",
+   "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+   "license": "apache-2.0",
+   "base_model": [
+    "ACE-Step/Ace-Step1.5"
+   ],
+   "downloads": 1142325,
+   "likes": 206,
+   "updated": "2026-10-28",
+   "files": [
+    {
+     "path": "split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+     "size": 4787825604,
+     "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+    },
+    {
+     "path": "split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+     "size": 1191588248,
+     "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7"
+    },
+    {
+     "path": "split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+     "size": 3708523360,
+     "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710"
+    },
+    {
+     "path": "split_files/vae/ace_1.5_vae.safetensors",
+     "size": 337431732,
+     "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb"
+    }
+   ],
+   "size": 10025368944
+  },
+  {
+   "id": "run-ollama",
+   "kind": "run",
+   "title": "Ollama",
+   "github": "ollama/ollama",
+   "why": "The program that runs the chat models. Saved so you can install it with no internet.",
+   "source": "github",
+   "version": "v0.40.21",
+   "updated": "2026-12-04",
+   "license": "MIT",
+   "files_by_os": {
+    "windows": {
+     "path": "OllamaSetup.exe",
+     "size": 2027628024,
+     "sha256": "613c3d713a2b2e40a24782a96a36748260e147c847d7be2d38a1666752db5cd2",
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/OllamaSetup.exe"
+    },
+    "macos": {
+     "path": "Ollama.dmg",
+     "size": 234932411,
+     "sha256": "12f28fe99b7ad87c7cf565fe046f28bc6263c334a324ca799f9ac538fbcff321",
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/Ollama.dmg"
+    },
+    "linux": {
+     "path": "ollama-linux-amd64.tar.zst",
+     "size": 1678084821,
+     "sha256": "cd138f8e33433ad7d5c227859e7dc04f6333e69fb1ad1729da5d972602064d7b",
+     "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/ollama-linux-amd64.tar.zst"
+    }
+   }
+  }
+ ]
+}

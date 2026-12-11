@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css"><style>
+body{width:1280px;background:#0a0b0d;--ink:#f1f2f4;--mut:#8b919b;--ok:#3ddc84;--hot:#ffb454;--line:#262a31;--panel:#111316;padding:26px}
+body:before{display:none}
+.win{border:1.5px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.bar{height:38px;border-bottom:1.5px solid var(--line);display:flex;align-items:center;padding:0 14px;gap:7px;font:400 12.5px/1 'JBM';color:var(--mut)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a2e36}.bar span{margin-left:10px}
+pre{font:400 14.6px/1.62 'JBM';color:#c9ced6;padding:18px 20px 20px;white-space:pre}
+pre b{color:#fff}pre .ok{color:var(--ok)}pre .hot{color:var(--hot)}pre .mut{color:#6b717b}
+</style></head><body><script src="data.js"></script><script>
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+let t=esc(window.ART.scan).split('\n').map(l=>{
+  if(/^(uncensored chat model|kit )/.test(l)) return '<b>'+l+'</b>';
+  l=l.replace(/too big for fast memory/,'<span class="mut">too big for fast memory</span>').replace(/(  )fits(\s|$)/,'$1<span class="ok">fits</span>$2')
+     .replace(/&lt;- runs now|&lt;- fits your disk/,m=>'<b class="ok">'+m+'</b>').replace(/UGI \d+\.\d/,m=>'<span class="hot">'+m+'</span>')
+     .replace(/^this machine:/,'<b>this machine:</b>');
+  return l}).join('\n');
+document.body.innerHTML+=`<div class="win"><div class="bar"><i></i><i></i><i></i><span>python ark.py scan</span></div><pre>${t}</pre></div>`;
+</script></body></html>

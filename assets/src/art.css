@@ -1,0 +1,11 @@
+@font-face { font-family: 'Inter'; src: url('fonts/Inter-var.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+@font-face { font-family: 'JBM'; src: url('fonts/JetBrainsMono-Regular.ttf'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'JBM'; src: url('fonts/JetBrainsMono-Bold.ttf'); font-weight: 700; font-display: block; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --bg: #0a0b0d; --panel: #111316; --line: #262a31; --ink: #f1f2f4; --mut: #8b919b; --dim: #4b515b; --ok: #3ddc84; --hot: #ffb454; --dot: #1b1e24; }
+body.light { --bg: #fbfaf7; --panel: #ffffff; --line: #dedbd3; --ink: #15171a; --mut: #62676f; --dim: #a9adb4; --ok: #12814a; --hot: #b45f06; --dot: #ebe8e0; }
+html, body { overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; font-feature-settings: 'tnum' 1; position: relative; }
+body:before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(var(--dot) 1px, transparent 1px); background-size: 20px 20px; }
+.mono { font-family: 'JBM', monospace; }
+i, b { font-style: normal; }
